@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Guerilla Warfare</title>
+    <meta name="claude:search" content="A playable 3D arcade run-and-gun for phones. A guerrilla monkey skydives into a neon sunset city and outruns a toxic storm: slide to steer, hold fire, jump, jetpack, stomp mutant rats, grind cables, swing on vines, run up a skyscraper and knock out a giant mutated silverback. Endless runner shooter with combos, power weapons, unlockable apes and missions." />
+    <style>body{background:#170a2c;touch-action:none;-webkit-user-select:none;user-select:none}</style>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <style>#home{position:fixed;z-index:99;top:calc(env(safe-area-inset-top) + 9px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:12px;background:#24103fe6;color:#fff;font:700 14px/1 system-ui,sans-serif;text-decoration:none;white-space:nowrap;touch-action:manipulation}@media(min-width:700px){#home{left:130px;transform:none}}#home:hover{background:#5b2fd0}#home:focus-visible{outline:3px solid #ffd93b}#home svg{width:11px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <a id="home" href="builds.html#guerilla" aria-label="Back to Justin's site"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M11 6H1M5 2 1 6l4 4"/></svg>Back</a>
+    <script>document.getElementById("home").addEventListener("click", () => { try { sessionStorage.setItem("jk-stop", "guerilla"); } catch { /* the address says it too */ } }); for (const k of ["pointerdown", "touchstart", "mousedown"]) document.getElementById("home").addEventListener(k, (e) => e.stopPropagation());</script>
+    <div id="root"></div>
+  <script src="./js/index-c02b1609ea9ce30021addf4d85ee4625.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://justin-kuehn-portfolio.vercel.app/sitemap.xml

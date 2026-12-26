@@ -1,1 +1,65 @@
-{ "cleanUrls": false, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/work",
+      "destination": "/builds",
+      "permanent": true
+    },
+    {
+      "source": "/work.html",
+      "destination": "/builds",
+      "permanent": true
+    },
+    {
+      "source": "/connect",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/connect.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/hobbies",
+      "destination": "/off-the-clock",
+      "permanent": true
+    },
+    {
+      "source": "/hobbies.html",
+      "destination": "/off-the-clock",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/v1/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/(part|site|page)-(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(img|fonts|art|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ]
+}
